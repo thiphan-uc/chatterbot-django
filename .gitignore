@@ -1,0 +1,37 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Byte-compiled / packaging
+build/
+dist/
+*.egg-info/
+
+# --- Django (we're not tracking local DBs) ---
+db.sqlite3
+dj.sqlite3
+data/
+*.sqlite3
+
+# Migrations (optional; keep if you want to version them)
+# **/migrations/
+# **/migrations/*.py
+# !**/migrations/__init__.py
+
+# --- OS / Editors ---
+.DS_Store
+.idea/
+.vscode/
+
+# Caches
+*.cache
+.cache/
+pip-wheel-metadata/
